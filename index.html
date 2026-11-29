@@ -81,7 +81,7 @@ input,select{width:100%;min-width:0;margin:5px 0;padding:10px;border:2px solid #
 const $=id=>document.getElementById(id),canvas=$('game'),ctx=canvas.getContext('2d');
 const W=960,H=600,keys=new Set(),WORLD_W=2200,WORLD_H=1350;
 const SUPABASE_URL='https://zvnczvofdrmymnxlxqhs.supabase.co';
-const SUPABASE_PUBLISHABLE_KEY='PASTE_YOUR_SUPABASE_PUBLISHABLE_KEY_HERE';
+const SUPABASE_PUBLISHABLE_KEY='sb_publishable_tOncAmZWsLn2-G93JHdbCQ_RM0QJqa4';
 const playerId=(crypto.randomUUID?crypto.randomUUID():'p'+Math.random().toString(36).slice(2));
 const colors=['#6ee7f9','#ff7eb6','#a6ff7a','#ffc857','#b69cff','#ff806e','#f4f7ff','#8fe0b0'];
 let supabaseClient=null,roomChannel=null,roomCode='',playerName='Player',myColor=colors[0],mySkin='runner',isHost=false;
